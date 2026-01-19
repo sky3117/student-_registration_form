@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Registration</title>
+        <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+        <div class="form-container">
+                <h1>Student Registration</h1>
+
+                <form id="registrationForm" novalidate>
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" required>
+                        <div class="error">Must contain 9–50 letters</div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                        <div class="error">Valid email required</div>
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" required>
+                        <div class="error">Age must be between 16 and 30</div>
+
+                        <button type="submit">Register</button>
+                </form>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+
+</html>
